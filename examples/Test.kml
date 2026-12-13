@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.0">
+<Document>
+  <name>My Trips</name>
+    <open>1</open>
+  <Style id="TimeStamp0">
+    <IconStyle>
+      <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//red-circle.png</href>      </Icon>
+    </IconStyle>
+    <LabelStyle>
+      <scale>0</scale>
+    </LabelStyle>
+  </Style>
+  <Style id="TimeStamp1">
+    <IconStyle>
+      <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//red-circle.png</href>      </Icon>
+    </IconStyle>
+    <LabelStyle>
+      <scale>1</scale>
+    </LabelStyle>
+  </Style>
+  <StyleMap id="StyleT">
+    <Pair>
+      <key>normal</key>
+      <styleUrl>#TimeStamp0</styleUrl>
+    </Pair>
+    <Pair>
+      <key>highlight</key>
+      <styleUrl>#TimeStamp1</styleUrl>
+    </Pair>
+  </StyleMap>
+    <Style id="DistanceStamp0">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//flag.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="DistanceStamp1">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//flag.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="StyleD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#DistanceStamp0</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#DistanceStamp1</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="SpeedStamp0">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//cabs.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="SpeedStamp1">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//cabs.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="StyleS">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#SpeedStamp0</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#SpeedStamp1</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="Unknown0">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//hospitals.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="Unknown1">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//hospitals.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="StyleU">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#Unknown0</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#Unknown1</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="MixStamp0">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//star.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="MixStamp1">
+      <IconStyle>
+        <Icon>
+<href>C:\Program Files (x86)\LogTool\DataLog\//Image//star.png</href>        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="StyleM">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#MixStamp0</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#MixStamp1</styleUrl>
+      </Pair>
+    </StyleMap>
+  <Folder>
+    <name>My Places</name>
+    <open>0</open>
+  <Placemark>
+    <name>TIME: 16:58:04.000</name>
+    <styleUrl>#StyleT</styleUrl>
+    <Point>
+      <coordinates>-13.608636,28.951681,0</coordinates>
+    </Point>
+    <description>
+      <![CDATA[Date: 2026/11/19<br />Time: 16:58:04.000<br />Latitude: 28.951681 N<br />Longitude: 13.608636 W<br />Speed: 26.830 km/h<br />DISTANCE:      0.00 m<br />]]>
+    </description>
+  </Placemark>
+  <Placemark>
+    <name>TIME: 16:58:14.000</name>
+    <styleUrl>#StyleT</styleUrl>
+    <Point>
+      <coordinates>-13.608317,28.952288,0</coordinates>
+    </Point>
+    <description>
+      <![CDATA[Date: 2026/11/19<br />Time: 16:58:14.000<br />Latitude: 28.952288 N<br />Longitude: 13.608317 W<br />Speed: 24.601 km/h<br />DISTANCE:     74.43 m<br />]]>
+    </description>
+  </Placemark>
+  </Folder>
+  <Folder>
+    <name>My Path</name>
+    <open>0</open>
+    <Placemark>
+      <name>Path-16711681</name>
+      <Style>
+        <LineStyle>
+          <color>ff00ffff</color>
+          <width>3.0</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -13.608317,28.952288,0
+          -13.608100,28.952750,0
+          -13.607871,28.953186,0
+          -13.607639,28.953549,0
+          -13.607099,28.953646,0
+          -13.606443,28.954052,0
+          -13.604942,28.958118,0
+          -13.604925,28.958135,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>
