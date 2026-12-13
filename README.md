@@ -10,15 +10,16 @@ When I just want to open a route quickly in Google Earth or a similar viewer, al
 What It Does
 
 • Removes "My Places" folders and unnecessary <open> tags.
-• Drops unused <Style> and <StyleMap> definitions while keeping styles referenced by the remaining track (including indirect references inside <StyleMap>).
-• Strips <IconStyle> blocks used for waypoint pins.
-• Unwraps <Document> and <Folder> containers when only a single <Placemark> remains.
+• Drops unused `<Style>` and `<StyleMap>` definitions while keeping styles referenced by the remaining track (including indirect references inside `<StyleMap>`).
+• Strips `<IconStyle>` blocks used for waypoint pins.
+• Unwraps `<Document>` and `<Folder>` containers when only a single `<Placemark>` remains.
 • Saves the output next to the input file with a -Track.kml suffix and prints the exact byte savings.
 
 Usage
 
 Requires Python 3.9+ (uses only the standard library).
-bash
-python clean_kml.py path/to/vacation.kml
-Verwende Code mit Vorsicht.
+```bash
+python kml_track_cleaner.py path/to/vacation.kml
+```
+
 This creates path/to/vacation-Track.kml in the same directory.
